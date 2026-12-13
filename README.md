@@ -1,12 +1,12 @@
 # spend-less-skills
 
-**32 free-first skills for people who are short on money and short on clients.** For small agencies, DTC brands, founders, makers and local businesses.
+**33 free-first skills for people who are short on money and short on clients.** For small agencies, DTC brands, founders, makers and local businesses.
 
 ## What will this cost me?
 
 | | Cost |
 |---|---|
-| These 32 skills | **$0** |
+| These 33 skills | **$0** |
 | Paid tools you must buy | **None** |
 | API keys you must have | **None** |
 | Ad budget you must have | **None** |
@@ -16,7 +16,7 @@ You do need an AI assistant to run them. Pick one:
 | Way to run the skills | What you pay | Good for |
 |---|---|---|
 | **Claude Free** | **$0** | Trying one skill at a time. Usage is limited. |
-| **Claude Pro** | **$20 a month**, or $17 a month if you pay $200 for a year | Regular use. Claude Code is included, so all 32 install at once. |
+| **Claude Pro** | **$20 a month**, or $17 a month if you pay $200 for a year | Regular use. Claude Code is included, so all 33 install at once. |
 | **Claude API** (pay per use) | **About $0.02 to $0.55 a session**. See below | Only if you already use the API |
 
 If you are short of money, start with Claude Free. **You do not need the API.**
@@ -37,7 +37,7 @@ Prices checked 13 December 2026 on [Claude's plan page](https://claude.com/prici
 
 | You are | Extra spend needed | Optional costs to watch |
 |---|---|---|
-| Agency or freelancer | **$0** | Cold email tools, outreach agencies |
+| Agency or freelancer | **$0** | Cold email tools, LinkedIn Sales Navigator, outreach agencies |
 | DTC brand | **$0** | Ads you already run. No skill tells you to raise the budget. |
 | Founder | **$0** | A small ad test, paid for only by cutting something else |
 | Maker or artist | **$0** | Marketplace ads and fees |
@@ -85,6 +85,7 @@ Every example below is a real public post, shortened and reworded. The last colu
 |---|---|---|
 | `agency-get-clients` | Referrals, YouTube, Upwork and Fiverr all dried up at once | Works through past clients, old quotes and introductions before any paid route |
 | `agency-cold-email-check` | Paid a cold email agency and got two meetings | Finds where outreach fails, tests 20 emails by hand, then says keep or stop |
+| `linkedin-clients` | LinkedIn messages got barely any response | Fixes the profile, picks 20 people and drafts messages, all on a free account |
 | `sales-conversations` | Sent many quotes and closed few | Finds where deals stop and gives you a call guide and a one-page quote |
 | `agency-offer-positioning` | Clients moved to AI editing tools | Finds what clients still pay for and tests it on people you know |
 | `agency-pricing` | Raised prices 30%, lost 6 clients, gained 9, and revenue rose 24.4% on the year | Works out your lowest safe price and plans the rise |
@@ -119,6 +120,7 @@ Every example below is a real public post, shortened and reworded. The last colu
 | `founder-seo-basics` | Published 50 pages while Google saw errors on 70 addresses | Checks that Google can see your pages before you write more |
 | `founder-signups-to-paid` | 102 companies joined the free plan and 12 paid | Finds where people stop between sign-up and payment |
 | `founder-ads-readiness` | €900 of Reddit ads brought no customers | Gives a clear yes or "not yet" before you spend |
+| `linkedin-clients` | Sends LinkedIn messages to find the first ten customers and hears almost nothing | For founders who sell to businesses. Works by hand, with no Sales Navigator or automation |
 | `customer-interviews` | Built what they assumed people needed, then rebuilt | Plans five short talks before you pay to build |
 
 **Example.** You say: *"Should I put $500 into ads?"* `founder-ads-readiness` asks if a stranger has ever bought, and where the $500 comes from. If nobody has, the answer is "not yet" and you go to `founder-first-users`. Extra spend: $0.
@@ -169,7 +171,7 @@ Every example below is a real public post, shortened and reworded. The last colu
 2. Open the `skills` folder. Compress the folder of the skill you want, such as `cut-my-spend`.
 3. In Claude, open **Plugins**, choose **Add**, then **Upload plugin**, and pick the file. Code execution must be on. [Claude's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) has the details.
 
-**Claude Code (Pro or higher), all 32 at once**
+**Claude Code (Pro or higher), all 33 at once**
 
 ```
 /plugin marketplace add TDI-INDIA/spend-less-skills
@@ -178,11 +180,11 @@ Every example below is a real public post, shortened and reworded. The last colu
 
 Then say: *"Use start-here. I run a small agency and I have no new clients."*
 
-## Why these 32?
+## Why these 33?
 
 This started from [LeadMagic/gtm-skills](https://github.com/LeadMagic/gtm-skills), a library of 211 skills for business software companies. Many suit larger teams. Its tool guide puts a solo founder's tools at $100 to $150 a month and a small team's at $400 to $600.
 
-We matched 217 real posts to skills. **16 skills cover 80% of the posts, and all 32 cover 99%.** That measures problems covered, not results. See [how we chose](docs/how-we-chose.md) and the [decision on each of the 211](docs/all-211-reviewed.csv).
+We matched 217 real posts to skills. **16 skills cover 80% of the posts, and all 33 cover 99%.** That measures problems covered, not results. Most posts came from Reddit, so problems discussed elsewhere are under-counted. See [how we chose](docs/how-we-chose.md) and the [decision on each of the 211](docs/all-211-reviewed.csv).
 
 ## Good to know
 

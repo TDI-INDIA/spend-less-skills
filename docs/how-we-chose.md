@@ -1,4 +1,4 @@
-# How 211 skills became 32
+# How 211 skills became 33
 
 ## The question
 
@@ -13,8 +13,8 @@ Which small set of skills covers most of the real problems?
 ## The result
 
 - **16 skills cover 174 of 217 posts (80%).** That is the 80% line.
-- All 32 skills cover 215 of 217 (99%).
-- 74 of the 211 topics were kept and merged. 137 were left out. Every decision is in [all-211-reviewed.csv](all-211-reviewed.csv).
+- All 33 skills cover 215 of 217 (99%).
+- 79 of the 211 topics were kept and merged. 132 were left out. Every decision is in [all-211-reviewed.csv](all-211-reviewed.csv).
 
 | Rank | Skill | Posts | Running total | Share |
 |---|---|---|---|---|
@@ -48,16 +48,16 @@ Which small set of skills covers most of the real problems?
 | 28 | `dtc-repeat-sales` | 2 | 213 | 98% |
 | 29 | `free-content-routine` | 2 | 215 | 99% |
 
-`cut-my-spend`, `free-tool-swap`, `start-here` have no posts as their main skill. `start-here` picks the skill. The others are here because the goal is lower spend.
+`cut-my-spend`, `free-tool-swap`, `linkedin-clients`, `start-here` have no posts as their main skill. `start-here` picks the skill. `cut-my-spend` and `free-tool-swap` are here because the goal is lower spend. `linkedin-clients` was added later: LinkedIn was not searched when the posts were collected, so a low count there says nothing about need.
 
 ## Why topics were left out
 
 | Reason | Skills |
 |---|---|
-| Set-up guide for one paid or named tool | 28 |
+| Set-up guide for one paid or named tool | 27 |
 | For companies with a sales, support or operations team | 23 |
-| Useful, but few or none of the 217 cases ask for it | 19 |
 | For teams selling to large named accounts | 17 |
+| Useful, but few or none of the 217 cases ask for it | 15 |
 | Fundraising, boards or selling the company | 10 |
 | Built around buying contact data or lists | 9 |
 | For building or connecting AI and automation, not a pain in the cases | 8 |
@@ -71,4 +71,5 @@ Which small set of skills covers most of the real problems?
 - "Covers" means a skill deals with that problem. It does not mean the skill solved it, and it does not mean 80% of business results. Nobody has measured that.
 - One person's judgement, helped by AI, matched posts to skills. Someone else might choose differently.
 - The posts were picked because they describe problems. They do not show how common a problem is.
+- Most posts come from Reddit. LinkedIn was not searched, so problems people discuss there are missing.
 - Two posts about finding a co-founder are not covered.

@@ -66,7 +66,7 @@ class ApiCost(unittest.TestCase):
 
 class Skills(unittest.TestCase):
     def test_every_skill(self):
-        self.assertEqual(len(NAMES), 32)
+        self.assertEqual(len(NAMES), 33)
         for name in NAMES:
             with self.subTest(name):
                 folder = SKILLS / name

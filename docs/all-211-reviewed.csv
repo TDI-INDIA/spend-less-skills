@@ -95,7 +95,7 @@ events-planning,founder-led,Left out,,Events and sponsorship cost money up front
 exiting-company,founder-led,Left out,,"Fundraising, boards or selling the company"
 financial-modeling,founder-led,Topic kept,cash-runway,
 first-hires-playbook,founder-led,Left out,,Hiring and pay for larger teams
-founder-brand,founder-led,Left out,,"Useful, but few or none of the 217 cases ask for it"
+founder-brand,founder-led,Topic kept,linkedin-clients,
 founder-comp-playbook,founder-led,Left out,,Hiring and pay for larger teams
 founder-sales,founder-led,Topic kept,sales-conversations,
 fundraising-strategy,founder-led,Left out,,"Fundraising, boards or selling the company"
@@ -134,10 +134,10 @@ revops-tech-stack,gtm-ops,Topic kept,cut-my-spend,
 content-marketing,inbound,Topic kept,free-content-routine,
 inbound-triage,inbound,Left out,,"For companies with a sales, support or operations team"
 landing-pages,inbound,Topic kept,traffic-no-sales,
-linkedin-algorithm,inbound,Left out,,"Useful, but few or none of the 217 cases ask for it"
-linkedin-live-strategy,inbound,Left out,,"Useful, but few or none of the 217 cases ask for it"
-sales-navigator-prospecting,inbound,Left out,,Set-up guide for one paid or named tool
-social-selling,inbound,Left out,,"Useful, but few or none of the 217 cases ask for it"
+linkedin-algorithm,inbound,Topic kept,linkedin-clients,
+linkedin-live-strategy,inbound,Topic kept,linkedin-clients,
+sales-navigator-prospecting,inbound,Topic kept,linkedin-clients,
+social-selling,inbound,Topic kept,linkedin-clients,
 website-visitor-identification,inbound,Left out,,Built around buying contact data or lists
 leadmagic-bulk-enrichment,leadmagic,Left out,,Set-up guide for one paid or named tool
 leadmagic-cli,leadmagic,Left out,,Set-up guide for one paid or named tool

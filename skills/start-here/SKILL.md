@@ -36,6 +36,7 @@ Every plan made with these skills costs the same or less per month than the pers
 |---|---|
 | Referrals dried up, no pipeline | `agency-get-clients` |
 | Cold email gets no replies or lands in spam | `agency-cold-email-check` |
+| I want clients from LinkedIn, nobody replies there | `linkedin-clients` |
 | Can't niche down, undercut, AI is taking the work | `agency-offer-positioning` |
 | What to charge, how to raise rates | `agency-pricing` |
 | Lost a big client, one client is most of the income | `agency-client-retention` |
@@ -57,6 +58,7 @@ Every plan made with these skills costs the same or less per month than the pers
 | Is it dead, should I build more | `founder-launch-diagnosis` |
 | No users, no audience, posts removed | `founder-first-users` |
 | Too many channels, no plan | `founder-one-channel` |
+| I sell to businesses and want to use LinkedIn | `linkedin-clients` |
 | No traffic from Google | `founder-seo-basics` |
 | Sign-ups but nobody pays | `founder-signups-to-paid` |
 | Should I try paid ads | `founder-ads-readiness` |
