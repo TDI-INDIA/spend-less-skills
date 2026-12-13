@@ -1,0 +1,212 @@
+original_skill,category,decision,covered_here_by,reason_left_out
+abm-1-to-1,abm,Left out,,For teams selling to large named accounts
+abm-1-to-few,abm,Left out,,For teams selling to large named accounts
+abm-1-to-many,abm,Left out,,For teams selling to large named accounts
+abm-strategy,abm,Left out,,For teams selling to large named accounts
+account-selection,abm,Left out,,For teams selling to large named accounts
+multi-thread-orchestration,abm,Left out,,For teams selling to large named accounts
+strategic-gifting,abm,Left out,,For teams selling to large named accounts
+1p-tagging-pixels,analytics,Topic kept,tracking-basics,
+a-b-testing,analytics,Topic kept,dtc-ad-diagnosis,
+attribution,analytics,Topic kept,tracking-basics,
+campaign-analytics,analytics,Topic kept,dtc-ad-diagnosis,
+deliverability-monitoring,analytics,Topic kept,agency-cold-email-check,
+event-analytics,analytics,Left out,,"For companies with a sales, support or operations team"
+growth-experimentation,analytics,Topic kept,founder-launch-diagnosis,
+gtm-metrics,analytics,Left out,,"For companies with a sales, support or operations team"
+gtm-system-architecture,analytics,Left out,,"For companies with a sales, support or operations team"
+marketing-strategy,analytics,Topic kept,founder-one-channel,
+paid-advertising,analytics,Topic kept,ad-spend-guard,
+proactive-alerts,analytics,Topic kept,ad-spend-guard,
+tracking-plan,analytics,Topic kept,tracking-basics,
+ai-sdr-setup,automation,Left out,,"Needs extra domains, mailboxes or sending volume"
+api-enrichment,automation,Left out,,Built around buying contact data or lists
+attio-setup,automation,Left out,,Set-up guide for one paid or named tool
+clay-automation,automation,Left out,,Set-up guide for one paid or named tool
+crm-integration,automation,Left out,,"For companies with a sales, support or operations team"
+hubspot-setup,automation,Left out,,Set-up guide for one paid or named tool
+mcp-setup,automation,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+n8n-automation,automation,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+salesforce-setup,automation,Left out,,Set-up guide for one paid or named tool
+skills-lock,automation,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+tool-selection-stack,automation,Topic kept,free-tool-swap,
+waterfall-enrichment,automation,Left out,,Built around buying contact data or lists
+aeo-strategy,content-seo,Left out,,"Useful, but few or none of the 217 cases ask for it"
+citation-harvesting,content-seo,Left out,,"Useful, but few or none of the 217 cases ask for it"
+faq-seo,content-seo,Topic kept,founder-seo-basics,
+pillar-pages,content-seo,Left out,,"Useful, but few or none of the 217 cases ask for it"
+pseo-strategy,content-seo,Left out,,"Useful, but few or none of the 217 cases ask for it"
+seo-strategy,content-seo,Topic kept,founder-seo-basics,
+technical-seo-audit,content-seo,Topic kept,founder-seo-basics,
+ad-creative-strategy,creative,Topic kept,dtc-ad-creative,
+ai-content-creation,creative,Topic kept,dtc-ad-creative,
+ai-video-creation,creative,Topic kept,dtc-ad-creative,
+content-distribution,creative,Topic kept,free-content-routine,
+copywriting,creative,Topic kept,page-copy,
+graphic-design-gtm,creative,Topic kept,dtc-ad-creative,
+growth-hacking-tactics,creative,Topic kept,founder-first-users,
+landing-page-copy,creative,Topic kept,page-copy,
+social-media-strategy,creative,Topic kept,free-content-routine,
+v0-lander,creative,Left out,,Set-up guide for one paid or named tool
+vibe-coding,creative,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+vibe-marketing,creative,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+cs-analytics-dashboards,customer-success,Left out,,"For companies with a sales, support or operations team"
+cs-playbooks,customer-success,Left out,,"For companies with a sales, support or operations team"
+customer-onboarding,customer-success,Topic kept,agency-delivery-system,
+headless-support,customer-success,Left out,,"For companies with a sales, support or operations team"
+qbr-planning,customer-success,Topic kept,agency-client-retention,
+sla-management,customer-success,Left out,,"For companies with a sales, support or operations team"
+support-tool-stack,customer-success,Left out,,Set-up guide for one paid or named tool
+content-syndication,demand-gen,Left out,,Events and sponsorship cost money up front
+paid-social-strategy,demand-gen,Topic kept,founder-ads-readiness,
+podcast-gtm,demand-gen,Left out,,"Useful, but few or none of the 217 cases ask for it"
+webinar-strategy,demand-gen,Left out,,Events and sponsorship cost money up front
+battlecard-builder,design,Left out,,"For companies with a sales, support or operations team"
+case-study-builder,design,Topic kept,proof-and-reviews,
+design-system-gtm,design,Left out,,"Useful, but few or none of the 217 cases ask for it"
+one-pager-builder,design,Left out,,"For companies with a sales, support or operations team"
+pitch-deck-builder,design,Left out,,"Fundraising, boards or selling the company"
+roi-calculator,design,Left out,,For teams selling to large named accounts
+ui-ux-gtm,design,Topic kept,traffic-no-sales,
+conference-strategy,events,Left out,,Events and sponsorship cost money up front
+event-driven-outreach,events,Left out,,For teams selling to large named accounts
+field-marketing,events,Left out,,Events and sponsorship cost money up front
+buyer-psychology,foundation,Left out,,"Useful, but few or none of the 217 cases ask for it"
+competitive-intel,foundation,Topic kept,agency-offer-positioning,
+gtm-context-bootstrap,foundation,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+gtm-context,foundation,Topic kept,start-here,
+icp-scoring,foundation,Left out,,For teams selling to large named accounts
+icp-targeting-tiers,foundation,Left out,,For teams selling to large named accounts
+positioning-messaging,foundation,Topic kept,agency-offer-positioning,
+pricing-strategy,foundation,Topic kept,agency-pricing,
+using-gtm-skills,foundation,Topic kept,start-here,
+advisor-recruitment,founder-led,Left out,,"Fundraising, boards or selling the company"
+board-meeting-prep,founder-led,Left out,,"Fundraising, boards or selling the company"
+brand-kit,founder-led,Left out,,"Useful, but few or none of the 217 cases ask for it"
+building-saas,founder-led,Left out,,"Useful, but few or none of the 217 cases ask for it"
+business-insurance,founder-led,Left out,,"Legal, insurance or security: needs a professional"
+co-founder-dynamics,founder-led,Left out,,"Useful, but few or none of the 217 cases ask for it"
+content-led-growth,founder-led,Topic kept,free-content-routine,
+data-privacy-compliance,founder-led,Left out,,"Legal, insurance or security: needs a professional"
+employment-compliance,founder-led,Left out,,"Legal, insurance or security: needs a professional"
+engineer-to-founder,founder-led,Topic kept,customer-interviews,
+equity-management,founder-led,Left out,,"Fundraising, boards or selling the company"
+events-planning,founder-led,Left out,,Events and sponsorship cost money up front
+exiting-company,founder-led,Left out,,"Fundraising, boards or selling the company"
+financial-modeling,founder-led,Topic kept,cash-runway,
+first-hires-playbook,founder-led,Left out,,Hiring and pay for larger teams
+founder-brand,founder-led,Left out,,"Useful, but few or none of the 217 cases ask for it"
+founder-comp-playbook,founder-led,Left out,,Hiring and pay for larger teams
+founder-sales,founder-led,Topic kept,sales-conversations,
+fundraising-strategy,founder-led,Left out,,"Fundraising, boards or selling the company"
+gtm-recruiting,founder-led,Left out,,Hiring and pay for larger teams
+gtm-role-descriptions,founder-led,Left out,,Hiring and pay for larger teams
+hiring-agencies,founder-led,Topic kept,hire-or-diy,
+hiring-by-role,founder-led,Left out,,Hiring and pay for larger teams
+hiring-contractors,founder-led,Topic kept,agency-delivery-system,
+investor-updates,founder-led,Left out,,"Fundraising, boards or selling the company"
+job-posting-strategy,founder-led,Left out,,Hiring and pay for larger teams
+launch-planning,founder-led,Topic kept,founder-launch-diagnosis,
+lead-magnets,founder-led,Left out,,"Useful, but few or none of the 217 cases ask for it"
+legal-for-founders,founder-led,Left out,,"Legal, insurance or security: needs a professional"
+partner-programs,founder-led,Left out,,"Useful, but few or none of the 217 cases ask for it"
+pricing-psychology,founder-led,Topic kept,agency-pricing,
+saas-metrics-calculator,founder-led,Topic kept,founder-launch-diagnosis,
+saas-outcomes,founder-led,Left out,,"Fundraising, boards or selling the company"
+sales-team-building,founder-led,Left out,,"For companies with a sales, support or operations team"
+security-assessments,founder-led,Left out,,"Legal, insurance or security: needs a professional"
+soc2-compliance,founder-led,Left out,,"Legal, insurance or security: needs a professional"
+solo-founder-gtm,founder-led,Topic kept,founder-first-users,
+startup-communities,founder-led,Topic kept,founder-first-users,
+vc-outreach,founder-led,Left out,,"Fundraising, boards or selling the company"
+vendor-contracts,founder-led,Left out,,"Legal, insurance or security: needs a professional"
+yc-ecosystem,founder-led,Left out,,"Fundraising, boards or selling the company"
+churn-prevention,growth,Topic kept,agency-client-retention,
+customer-marketing,growth,Topic kept,proof-and-reviews,
+expansion-selling,growth,Topic kept,agency-client-retention,
+referral-programs,growth,Topic kept,agency-get-clients,
+review-platforms,growth,Topic kept,proof-and-reviews,
+campaign-governance,gtm-ops,Left out,,"For companies with a sales, support or operations team"
+gtm-operations,gtm-ops,Left out,,"For companies with a sales, support or operations team"
+gtm-spend-management,gtm-ops,Topic kept,cut-my-spend,
+gtm-tool-cost-model,gtm-ops,Topic kept,cut-my-spend,
+revops-tech-stack,gtm-ops,Topic kept,cut-my-spend,
+content-marketing,inbound,Topic kept,free-content-routine,
+inbound-triage,inbound,Left out,,"For companies with a sales, support or operations team"
+landing-pages,inbound,Topic kept,traffic-no-sales,
+linkedin-algorithm,inbound,Left out,,"Useful, but few or none of the 217 cases ask for it"
+linkedin-live-strategy,inbound,Left out,,"Useful, but few or none of the 217 cases ask for it"
+sales-navigator-prospecting,inbound,Left out,,Set-up guide for one paid or named tool
+social-selling,inbound,Left out,,"Useful, but few or none of the 217 cases ask for it"
+website-visitor-identification,inbound,Left out,,Built around buying contact data or lists
+leadmagic-bulk-enrichment,leadmagic,Left out,,Set-up guide for one paid or named tool
+leadmagic-cli,leadmagic,Left out,,Set-up guide for one paid or named tool
+leadmagic-integrations,leadmagic,Left out,,Set-up guide for one paid or named tool
+leadmagic-job-change,leadmagic,Left out,,Set-up guide for one paid or named tool
+leadmagic-mcp,leadmagic,Left out,,Set-up guide for one paid or named tool
+leadmagic-waterfall,leadmagic,Left out,,Set-up guide for one paid or named tool
+churn-prediction,lifecycle,Topic kept,agency-client-retention,
+lifecycle-drips,lifecycle,Topic kept,dtc-repeat-sales,
+mql-nurture,lifecycle,Left out,,"For companies with a sales, support or operations team"
+onboarding-sequences,lifecycle,Topic kept,founder-signups-to-paid,
+re-engagement,lifecycle,Topic kept,agency-get-clients,
+executive-compensation,management-leadership,Left out,,Hiring and pay for larger teams
+gtm-leadership,management-leadership,Left out,,"For companies with a sales, support or operations team"
+revenue-team-onboarding,management-leadership,Left out,,"For companies with a sales, support or operations team"
+sales-coaching,management-leadership,Left out,,"For companies with a sales, support or operations team"
+team-management,management-leadership,Topic kept,agency-delivery-system,
+cold-calling,outbound,Left out,,"For companies with a sales, support or operations team"
+cold-email-copywriting,outbound,Topic kept,agency-cold-email-check,
+cold-email-strategy,outbound,Topic kept,agency-cold-email-check,
+domain-infrastructure,outbound,Left out,,"Needs extra domains, mailboxes or sending volume"
+email-deliverability,outbound,Topic kept,agency-cold-email-check,
+inbox-setup,outbound,Left out,,"Needs extra domains, mailboxes or sending volume"
+multi-channel-outreach,outbound,Left out,,"Needs extra domains, mailboxes or sending volume"
+rb2b-outbound-triggers,outbound,Left out,,Set-up guide for one paid or named tool
+reply-handling,outbound,Topic kept,agency-cold-email-check,
+sending-platforms,outbound,Left out,,Set-up guide for one paid or named tool
+co-marketing,partnerships,Left out,,"Useful, but few or none of the 217 cases ask for it"
+integration-partnerships,partnerships,Left out,,"Useful, but few or none of the 217 cases ask for it"
+partnership-strategy,partnerships,Topic kept,agency-get-clients,
+developer-gtm,product-led-growth,Left out,,"Useful, but few or none of the 217 cases ask for it"
+freemium-optimization,product-led-growth,Topic kept,founder-signups-to-paid,
+plg-strategy,product-led-growth,Topic kept,founder-signups-to-paid,
+customer-research,product-marketing,Topic kept,customer-interviews,
+win-loss-analysis,product-marketing,Topic kept,customer-interviews,
+contact-verification,prospecting,Left out,,Built around buying contact data or lists
+data-enrichment-strategy,prospecting,Left out,,Built around buying contact data or lists
+email-finding,prospecting,Left out,,Built around buying contact data or lists
+lead-enrichment,prospecting,Left out,,Built around buying contact data or lists
+lead-finding,prospecting,Left out,,Built around buying contact data or lists
+list-building,prospecting,Left out,,Built around buying contact data or lists
+signal-scoring,prospecting,Left out,,For teams selling to large named accounts
+social-intent-monitoring,prospecting,Topic kept,founder-first-users,
+earnings-signal-play,sales-plays,Left out,,For teams selling to large named accounts
+funding-signal-play,sales-plays,Left out,,For teams selling to large named accounts
+hiring-signal-play,sales-plays,Left out,,For teams selling to large named accounts
+job-change-play,sales-plays,Left out,,For teams selling to large named accounts
+product-launch-play,sales-plays,Left out,,For teams selling to large named accounts
+buyer-indecision,sales-revops,Topic kept,sales-conversations,
+deal-desk,sales-revops,Topic kept,agency-pricing,
+demo-scripts,sales-revops,Left out,,"For companies with a sales, support or operations team"
+meeting-prep,sales-revops,Topic kept,sales-conversations,
+objection-handling,sales-revops,Topic kept,sales-conversations,
+pipeline-management,sales-revops,Left out,,"For companies with a sales, support or operations team"
+revenue-forecasting,sales-revops,Left out,,"For companies with a sales, support or operations team"
+sales-enablement,sales-revops,Left out,,"For companies with a sales, support or operations team"
+transparency-selling,sales-revops,Topic kept,sales-conversations,
+ai-prompts-toolkit,tools,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+analytics-toolkit,tools,Left out,,Set-up guide for one paid or named tool
+clay-loops-toolkit,tools,Left out,,Set-up guide for one paid or named tool
+clay-toolkit,tools,Left out,,Set-up guide for one paid or named tool
+crm-toolkit,tools,Left out,,Set-up guide for one paid or named tool
+hubspot-sequences,tools,Left out,,Set-up guide for one paid or named tool
+instantly-sequences,tools,Left out,,Set-up guide for one paid or named tool
+leadmagic-toolkit,tools,Left out,,Set-up guide for one paid or named tool
+lemlist-setup,tools,Left out,,Set-up guide for one paid or named tool
+n8n-toolkit,tools,Left out,,"For building or connecting AI and automation, not a pain in the cases"
+outreach-sequences,tools,Left out,,Set-up guide for one paid or named tool
+salesloft-cadences,tools,Left out,,Set-up guide for one paid or named tool
+sequencing-toolkit,tools,Left out,,Set-up guide for one paid or named tool
+smartlead-workflows,tools,Left out,,Set-up guide for one paid or named tool
+support-toolkit,tools,Left out,,Set-up guide for one paid or named tool

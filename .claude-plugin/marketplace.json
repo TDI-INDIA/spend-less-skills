@@ -1,0 +1,12 @@
+{
+  "name": "spend-less-skills",
+  "owner": { "name": "TDI-INDIA" },
+  "description": "Free-first skills for people with more problems than budget.",
+  "plugins": [
+    {
+      "name": "spend-less-skills",
+      "source": "./",
+      "description": "32 skills that cut spend first and grow second. No paid tools or API keys needed."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+item,now_per_month,planned_per_month,verdict,free_route_tried,stop_rule,stop_date
+Scheduling tool,12,0,swap,,,
+Design tool (2 seats),30,15,shrink,,,
+Ads that never sold,300,0,pause,,,
+Website hosting,20,20,keep,,,
+Search ad test,0,100,new,Asked past buyers and posted in two groups for a month,Stop at 100 spent or 30 clicks with no sale,2027-01-31

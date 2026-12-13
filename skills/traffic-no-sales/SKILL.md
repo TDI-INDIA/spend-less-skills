@@ -1,0 +1,61 @@
+---
+name: traffic-no-sales
+description: >-
+  Finds why people visit a shop, product page or agency website but do not buy or enquire. Use
+  for "I get traffic but no sales", "clicks but no orders", "add to carts but no purchases",
+  "thousands of views and no sales", "my website doesn't convert", or "it sells in person but not
+  online". Works for DTC brands, founders, makers, local businesses and agencies.
+---
+
+# Traffic but no sales
+
+## What the cases show
+
+- Fit comes before button colour. One countdown tool has steady use but almost nobody pays, and its founder concluded most people need it only once (F59).
+- A product can be fine while the page fails. A dog harness sells well at events and not online (F83).
+- A view is not a buying visit. One TikTok seller gets 100,000 to 500,000 views on one in three videos and has no sales (F82).
+- First sales from friends prove little (F72).
+
+Full list: `references/cases.md`.
+
+## Ask first
+
+1. The page address, price, and what counts as a sale or enquiry.
+2. Visits by source for the last 30 days, then add to carts or form starts, then sales.
+3. Any sale to a stranger so far? Where and how?
+4. Does it sell anywhere else, such as events, marketplaces or in person?
+
+## Steps
+
+1. **Check there is enough traffic to judge.** State the numbers. With a few dozen visits, no sales means little.
+2. **Check the visitors.** Split by source, country and device. Ask what each visitor was looking for when they arrived. Entertainment views and wrong-country visits rarely show buying intent.
+3. **Check the path works.** Place a test order on a phone. Note total cost with shipping, payment options, errors and delivery time.
+4. **Find the biggest drop:** visit → product view → cart → checkout → paid. Work on that step only.
+5. **Watch real visits** with [Microsoft Clarity](https://clarity.microsoft.com/pricing), which is free. Watch at least ten recordings and write down where people stop. Tell visitors about recording if local privacy rules require it.
+6. **Run a five-second test** with five people who are not friends: What is it? Who is it for? What does it cost? Why trust it?
+7. **Compare with where it does sell.** Write down what buyers see, touch, ask and hear at the event. Put each of those on the page.
+8. **Ask the people who nearly bought.** One question by email or chat: "What stopped you today?"
+
+## Likely causes, in the order to check
+
+1. Wrong visitors
+2. Broken or expensive checkout
+3. Unclear what it is or who it is for
+4. No reason to trust it: no reviews, no real photos, no returns policy
+5. Price not explained
+6. The need is rare or one-off, which a better page will not fix
+
+## Keep the spend down
+
+- **Free route first:** five strangers, one test order and free recordings.
+- **Usual leak:** buying more traffic for a page that does not sell.
+- **Spend line:** finish with spend now, spend planned and the difference. Planned must not be higher than now. Any new cost needs a free route already tried, a monthly cap, a stop rule and a stop date. Check the plan with the script in `cut-my-spend`.
+
+## Output
+
+A table of the path with counts and the biggest drop, the likely cause with the evidence for it, up to three fixes in order, and what number should move.
+
+## Do not
+
+- Quote a "normal" conversion rate.
+- Invent reviews, scarcity or customer logos.
