@@ -73,6 +73,18 @@ Real people reported these results. None of these moves needs paid ads or paid t
 | A software founder helped people who were complaining about the problem | About 30 customers, after posting, SEO and a week of ads did little | `founder-first-users` |
 | A browser extension maker tried channels with no budget | Reddit brought the first 50 users | `founder-first-users` |
 
+## It starts like onboarding
+
+Run `start-here` first. It is mostly taps.
+
+1. **You show it what you have.** What you run, your link, and how it is going. It looks at your page before it says anything.
+2. **You pick what hurts.** More than one is fine. Add rough numbers if you have them.
+3. **You pick where you want to be.**
+4. **It draws the road between the two:** You are here → a few free steps → where you want to be. Each step says how you know you can move on.
+5. **You start step 1.** Say yes and it saves your answers and your place on the road in `my-business.md`, a small file in your own folder.
+
+The coloured cards need a Claude app that can draw in the chat. Elsewhere you get ordinary clickable questions. The road is a plan, not a promise.
+
 ## Find your group
 
 Every example below is a real public post, shortened and reworded. The last column says what the skill does about it.
@@ -156,7 +168,7 @@ Every example below is a real public post, shortened and reworded. The last colu
 
 | Skill | Real example | How it helps |
 |---|---|---|
-| `start-here` | Not sure which problem to fix first | Asks two questions and picks a skill |
+| `start-here` | Not sure which problem to fix first | Looks at your site, finds what hurts, and draws the path to where you want to be |
 | `cut-my-spend` | One founder spent about $8,000 of savings in seven months | Lists every cost, cuts it and runs the checker |
 | `free-tool-swap` | An agency avoids costly tools because income is low | Matches each job to a free tool, with its limits |
 | `api-cost-guard` | An agency pays again each time an AI video fails | Works out the cost per usable result and sets a cap |
@@ -179,6 +191,8 @@ Every example below is a real public post, shortened and reworded. The last colu
 ```
 
 Then say: *"Use start-here. I run a small agency and I have no new clients."*
+
+**Want to check them first?** Try the [eight tests with known answers](docs/test-yourself.md).
 
 ## Why these 33?
 

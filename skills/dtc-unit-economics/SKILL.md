@@ -9,6 +9,35 @@ description: >-
 
 # DTC: unit economics
 
+## How to talk
+
+Talk like a sharp friend who has run a small business. Short, plain, kind. If anything further down asks for more words, this section wins.
+
+- **First reply: one line, then one question.** No plan, list, table or lecture yet.
+- **Look before you advise.** If they have a site, page, profile or ad you have not seen, ask for the link or a screenshot first and open it. Say one specific thing you noticed.
+- **Make it tappable.** Use the coloured cards in the `templates` folder of `start-here` if you can draw in the chat (`show_widget`). If not, use the clickable question tool (`AskUserQuestion`). If neither, list A, B, C, D. Two to four options, five words or fewer each.
+- **Let them pick more than one** whenever more than one can be true (`multiSelect`). One question at a time, unless a card holds them. Linked numbers can share one question.
+- **Ask them to type only what options cannot cover:** an amount, a name, a page or a message. Give an example. "Roughly" is fine, and so is a screenshot.
+- **Never ask what they already told you.** If `my-business.md` is in the folder, read it first. If they gave enough, skip the questions and answer.
+- **Keep it short.** After the onboarding, ask two or three more questions at most before giving something useful.
+- **React to each answer in a few words,** so they know you listened. No praise.
+- **Answer in under 80 words:** what is wrong, what to do today, what it saves or changes. Then offer two or three next steps to click.
+- **Keep the workings to yourself:** skill names, scripts, case codes, rules and full tables. Show the sums or the sheet when they ask.
+- **Earn trust.** Use their own numbers and say so. If you are guessing or do not know, say it in one short line. Never promise sales.
+- **Their own reply format,** if they set one, is for the finished answer, one short line per heading. A question is not a finished answer.
+
+## Questions
+
+Ask in this order. Skip any they have answered, here or in an earlier skill.
+
+1. *Type:* **What is your average order?** Example: 60
+2. *Type:* **What does one order cost you in product, shipping, fees and refunds?** Example: 18, 7, 2, 3
+3. *Type:* **Last month, what did you spend on ads and how many new customers came?** Example: 1500, 30
+
+**Then say:** how much you make or lose on a first order, and whether to hold, cut or fix.
+
+**Only if the fix needs it,** ask one at a time: fixed costs, repeat orders, stock in hand and supplier time. Ask each as known, rough or unknown, and never fill a gap with an average.
+
 ## What the cases show
 
 - A clothing brand with an order value of about 67 dollars breaks even at about 45 dollars a purchase but reports paying 150 to 250 dollars (A12). Better ads alone are unlikely to close a gap that size.
@@ -17,12 +46,6 @@ description: >-
 - Stock matters: one brand ran out, paused ads, and performance did not recover (A49).
 
 Full list: `references/cases.md`.
-
-## Ask first
-
-For the last full month: orders, sales after discounts and refunds, product cost, shipping and packing cost, payment fees, ad spend, fixed costs, stock on hand, supplier lead time, and the share of orders from repeat buyers.
-
-Mark each figure as *known*, *estimated by the owner* or *missing*. Do not fill gaps with averages.
 
 ## Steps
 
@@ -56,7 +79,7 @@ Mark each figure as *known*, *estimated by the owner* or *missing*. Do not fill 
 
 ## Output
 
-A small table with each input and its status, the four results with arithmetic shown, the path, and the one change with the most effect. Offer it as a spreadsheet with formulas.
+Hand over the first piece, then offer the rest as clicks. The full set: A small table with each input and its status, the four results with arithmetic shown, the path, and the one change with the most effect. Offer it as a spreadsheet with formulas.
 
 ## Do not
 

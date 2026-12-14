@@ -1,0 +1,64 @@
+<h2 class="sr-only">A short set of questions about your business, answered mostly by tapping coloured buttons.</h2>
+<style>
+.sl{border:0.5px solid var(--border);border-radius:16px;padding:20px;background:var(--surface-2)}
+.sl-bar{display:flex;gap:6px;margin-bottom:16px}.sl-bar i{flex:1;height:6px;border-radius:3px;background:var(--bg-neutral)}
+.sl h3{margin:0 0 10px;font-size:18px;font-weight:500}.sl p{margin:0 0 14px;font-size:14px;color:var(--text-secondary)}
+.sl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px}
+.sl .sl-tile{display:flex;align-items:center;gap:10px;min-height:60px;height:auto;padding:12px 14px;border:0;border-radius:12px;background:var(--c);color:#fff;font-size:15px;font-weight:500;text-align:left;cursor:pointer;white-space:normal}
+.sl .sl-tile:hover{filter:brightness(1.12);background:var(--c)}.sl .sl-tile i{font-size:20px}.sl-tile span{flex:1}
+.sl .sl-tile[aria-pressed=true]{box-shadow:0 0 0 2px var(--surface-2),0 0 0 5px var(--c)}
+.sl .sl-tile:focus-visible{outline:3px solid var(--text-primary);outline-offset:2px}
+.sl label{display:block;font-size:14px;margin:0 0 12px}.sl input{width:100%;margin-top:4px;box-sizing:border-box}
+.sl-foot{display:flex;gap:10px;align-items:center;margin-top:16px;flex-wrap:wrap}.sl-err{font-size:13px;color:var(--text-danger);min-height:18px;margin-top:8px}
+.sl .sl-go{background:#0A7C66;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:500}.sl .sl-go:hover{background:#065848}
+</style>
+<div class="sl" id="sl" aria-live="polite"></div>
+<script>
+(function(){
+const STEPS=[
+{key:"I run",ask:"What do you run?",type:"one",options:[["Agency or freelance","briefcase"],["Online shop","shopping-cart"],["App or software","device-laptop"],["Local business","map-pin"]]},
+{key:"See it",ask:"Show me what you've got",hint:"I'll look at it before I say anything.",type:"fields",skip:"Nothing online yet",
+ fields:[["Link","Your page, shop, app or profile","yoursite.com"],["For","Who is it for, and what does it do for them?","cafe owners who waste food"]]},
+{key:"Going",ask:"How is it going?",type:"one",options:[["Just starting","plant-2"],["A few sales","coin"],["Steady, want more","trending-up"],["Sales are dropping","trending-down"]]}
+];
+const COLORS=["#6A45F0","#0A7C66","#C8400F","#1667D9","#C4246A","#9A5B00","#3B7A12","#C62828"];
+const box=document.getElementById("sl"),got=STEPS.map(()=>null);let at=0;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const btn=(c,x,f)=>{const b=el("button",c,x);b.type="button";b.onclick=f;return b};
+function draw(){
+ const s=STEPS[at];box.replaceChildren();
+ const bar=el("div","sl-bar");bar.setAttribute("role","img");bar.setAttribute("aria-label","Step "+(at+1)+" of "+STEPS.length);
+ STEPS.forEach((_,i)=>{const d=el("i");if(i<=at)d.style.background=COLORS[i%COLORS.length];bar.append(d)});
+ box.append(bar,el("h3","",s.ask));
+ const hint=s.hint||(s.type==="many"?"Pick every one that fits.":"");if(hint)box.append(el("p","",hint));
+ const err=el("div","sl-err");err.setAttribute("role","alert");const foot=el("div","sl-foot");
+ let read;
+ if(s.type==="fields"){
+  const ins=s.fields.map(([k,q,ph],i)=>{const l=el("label","",q),n=el("input");n.type="text";n.placeholder=ph;n.value=(Array.isArray(got[at])&&got[at][i])||"";n.oninput=()=>err.textContent="";n.onkeydown=e=>{if(e.key==="Enter")next()};l.append(n);box.append(l);return n});
+  read=()=>{const v=ins.map(n=>n.value.trim());return v.some(Boolean)?v:null};
+ }else{
+  const grid=el("div","sl-grid"),on=new Set(got[at]||[]);
+  s.options.forEach(([name,icon],i)=>{
+   const b=btn("sl-tile",null,()=>{
+    err.textContent="";
+    if(s.type==="one"){got[at]=[name];return go(at+1)}
+    on.has(name)?on.delete(name):on.add(name);paint()});
+   b.style.setProperty("--c",COLORS[i%COLORS.length]);
+   const ic=el("i","ti ti-"+icon),tick=el("i","ti");ic.setAttribute("aria-hidden","true");tick.setAttribute("aria-hidden","true");b.append(ic,el("span","",name),tick);
+   const paint=()=>{const y=on.has(name);b.setAttribute("aria-pressed",y);tick.className=y?"ti ti-check":"ti"};paint();grid.append(b)});
+  box.append(grid);read=()=>on.size?[...on]:null;
+ }
+ function next(){const v=read();if(!v){err.textContent=s.type==="fields"?"Fill in at least one, or skip.":"Pick at least one.";return}got[at]=v;go(at+1)}
+ if(at)foot.append(btn("","Back",()=>{at--;draw()}));
+ if(s.type!=="one"||got[at])foot.append(btn("sl-go",at===STEPS.length-1?"Done":"Next",next));
+ if(s.skip)foot.append(btn("",s.skip,()=>{got[at]=s.skip;go(at+1)}));
+ box.append(err);if(foot.children.length)box.append(foot);
+}
+function go(n){if(n<STEPS.length){at=n;draw();return}
+ const text="My answers. "+STEPS.map((s,i)=>{const g=got[i];if(typeof g==="string")return s.key+": "+g;
+  return s.type==="fields"?s.fields.map(([k],j)=>k+": "+(g[j]||"not sure")).join(" | "):s.key+": "+g.join(" + ")}).join(" | ");
+ box.replaceChildren(el("h3","","Got it"),el("p","","Your answers are in the message box. Press send and I'll take a look."),btn("","Change an answer",()=>{at=0;draw()}));
+ if(typeof sendPrompt==="function")sendPrompt(text);else box.append(el("p","","Copy this into the chat: "+text))}
+draw();
+})();
+</script>

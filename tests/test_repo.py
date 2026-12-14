@@ -85,6 +85,61 @@ class Skills(unittest.TestCase):
                     cases = (folder / "references/cases.md").read_text()
                     self.assertFalse([c for c in cited if f"| {c} |" not in cases])
 
+    def test_every_skill_talks_the_same_short_way(self):
+        def talk(name):
+            return re.search(r"^## How to talk\n.*?(?=^## )", (SKILLS / name / "SKILL.md").read_text(), re.M | re.S)[0]
+        for name in NAMES:
+            with self.subTest(name):
+                self.assertEqual(talk(name), talk("start-here"))
+                text = (SKILLS / name / "SKILL.md").read_text()
+                self.assertNotIn("## Ask first", text)
+                self.assertEqual(re.search(r"^## (.*)", text, re.M)[1], "How to talk")
+
+    def test_questions_are_few_and_clickable(self):
+        for name in NAMES - {"start-here"}:
+            with self.subTest(name):
+                text = (SKILLS / name / "SKILL.md").read_text()
+                block = re.search(r"^## Questions\n(.*?)(?=^## )", text, re.M | re.S)[1]
+                asked = re.findall(r"^\d\. \*(Pick one|Pick any|Type):\* \*\*(.+?)\*\*(.*)$", block, re.M)
+                self.assertTrue(2 <= len(asked) <= 4, len(asked))
+                self.assertIn("**Then say:**", block)
+                for kind, _, rest in asked:
+                    if kind != "Type" and "their own items" not in rest:
+                        self.options_ok(re.sub(r"\(.*\)", "", rest))
+
+    def test_start_here_options(self):
+        text = (SKILLS / "start-here/SKILL.md").read_text()
+        rows = re.findall(r"^\|[^|]+\| ((?:\*\*.+?\*\* )?[^|`]+ · [^|`]+) \|", text, re.M)
+        self.assertEqual(len(rows), 8)
+        for row in rows:
+            self.options_ok(re.sub(r"\*\*.+?\*\*", "", row))
+
+    def test_start_here_is_an_onboarding(self):
+        text = (SKILLS / "start-here/SKILL.md").read_text()
+        order = ["### 1. Card one", "### 2. Look before", "### 3. Card two", "### 4. Draw the path",
+                 "### 5. Start walking", "### 6. Remember them", "## When they come back"]
+        places = [text.index(step) for step in order]
+        self.assertEqual(places, sorted(places))
+
+    def test_cards_are_safe_and_readable(self):
+        def light(colour):
+            parts = [int(colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            r, g, b = [p / 12.92 if p <= 0.03928 else ((p + 0.055) / 1.055) ** 2.4 for p in parts]
+            return 0.2126 * r + 0.7152 * g + 0.0722 * b
+        for name, data in (("card.html", "const STEPS=["), ("path.html", "const PATH={")):
+            html = (SKILLS / "start-here/templates" / name).read_text()
+            self.assertEqual(html.count(data), 1)
+            self.assertNotIn("innerHTML", html)
+            self.assertNotRegex(html, r"fetch\(|XMLHttpRequest|https?://(?!www\.w3\.org/2000/svg)")
+            for colour in re.search(r"const COLORS=\[(.*?)\]", html)[1].replace('"', "").split(","):
+                self.assertGreaterEqual(1.05 / (light(colour) + 0.05), 4.5, colour)
+
+    def options_ok(self, text):
+        options = [o.strip() for o in text.split("·")]
+        self.assertTrue(2 <= len(options) <= 4, options)
+        for option in options:
+            self.assertLessEqual(len(option.split()), 5, option)
+
     def test_readme_and_router_list_every_skill(self):
         for doc in (ROOT / "README.md", SKILLS / "start-here/SKILL.md"):
             text = doc.read_text()

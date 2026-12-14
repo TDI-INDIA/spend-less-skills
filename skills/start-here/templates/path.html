@@ -1,0 +1,44 @@
+<h2 class="sr-only">A road from where the business is now to where the owner wants it to be, with the steps in between.</h2>
+<style>
+.rd{display:grid;grid-template-columns:76px minmax(0,1fr)}.rd svg{width:76px;height:100%;min-height:92px;display:block}
+.rd-c{padding:10px 0}.rd-in{border-radius:12px;padding:12px 16px;border:0.5px solid var(--border);background:var(--surface-2)}
+.rd-in b{font-weight:500;font-size:16px;display:block}.rd-in span{font-size:14px;color:var(--text-secondary);display:block}
+.rd-end{background:var(--c);border:0}.rd-end b,.rd-end span{color:#fff}.rd-in small{font-size:12px;color:var(--text-secondary)}.rd-end small{color:#fff}
+.rd-now{outline:2px solid var(--c)}.rd-act{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0 76px}
+.rd-act .go{background:#0A7C66;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:500}.rd-act .go:hover{background:#065848}
+</style>
+<div id="rd"></div>
+<script>
+(function(){
+const PATH={
+now:{title:"App just launched",facts:["Nobody uses it yet","Posting has not brought users"]},
+stops:[
+["Help 3 people who have the problem","Move on when 3 people reply"],
+["Get 5 of them to try it","Move on when 2 come back on their own"],
+["Ask those who came back to pay","Move on when 1 pays"]],
+done:0,
+goal:{title:"First 10 paying users",facts:["By the end of March"]}
+};
+const COLORS=["#6A45F0","#1667D9","#9A5B00","#C4246A","#3B7A12"],NS="http://www.w3.org/2000/svg",root=document.getElementById("rd");
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const n=PATH.stops.length;
+function row(i,color,mark,small,title,facts,end){
+ const r=el("div","rd"),s=sv("svg",{viewBox:"0 0 76 100",preserveAspectRatio:"none","aria-hidden":"true"});
+ const side=i%2?50:26,mid=38;
+ const top=i===0?"M"+side+" 50":"M"+mid+" 0 C"+mid+" 25 "+side+" 25 "+side+" 50",bot=i===n+1?"":" C"+side+" 75 "+mid+" 75 "+mid+" 100";
+ [["#888780",18,""],["#fff",2,"7 6"]].forEach(([c,w,d])=>s.append(sv("path",{d:top+bot,fill:"none",stroke:c,"stroke-width":w,"stroke-dasharray":d,"vector-effect":"non-scaling-stroke"})));
+ const cell=el("div");cell.style.cssText="position:relative";cell.append(s);
+ const m=el("div");m.style.cssText="position:absolute;top:50%;left:"+side+"px;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:16px;color:#fff;border:3px solid var(--surface-2);box-sizing:border-box;background:"+color;
+ if(/^ti-/.test(mark)){const ic=el("i","ti "+mark);ic.setAttribute("aria-hidden","true");m.append(ic)}else m.textContent=mark;cell.append(m);
+ const c=el("div","rd-c"),b=el("div","rd-in"+(end?" rd-end":""));b.style.setProperty("--c",color);
+ if(i===PATH.done+1&&!end)b.classList.add("rd-now");
+ b.append(el("small","",small),el("b","",title));facts.forEach(f=>b.append(el("span","",f)));c.append(b);r.append(cell,c);root.append(r)}
+row(0,"#C8400F","ti-map-pin","You are here",PATH.now.title,PATH.now.facts,true);
+PATH.stops.forEach(([t,f],i)=>{const d=i<PATH.done;row(i+1,COLORS[i%COLORS.length],d?"ti-check":String(i+1),d?"Done":i===PATH.done?"Start here":"Then",t,[f],false)});
+row(n+1,"#0A7C66","ti-flag","Where you want to be",PATH.goal.title,PATH.goal.facts,true);
+const act=el("div","rd-act"),say=el("span");say.style.cssText="font-size:13px;color:var(--text-secondary);align-self:center";say.setAttribute("role","status");
+[["go","Start step "+(PATH.done+1),"Start step "+(PATH.done+1)+" of my path"],["","Change something","I want to change something on my path"]].forEach(([c,l,t])=>{if(c&&PATH.done>=n)return;const b=el("button",c,l);b.type="button";b.onclick=()=>{if(typeof sendPrompt==="function"){sendPrompt(t);say.textContent="Now press send."}else say.textContent="Type: "+t};act.append(b)});
+act.append(say);root.append(act);
+})();
+</script>
